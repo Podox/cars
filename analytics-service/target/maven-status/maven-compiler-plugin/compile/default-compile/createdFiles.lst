@@ -1,0 +1,7 @@
+com\example\carrental\analytics\consumer\AnalyticsConsumer.class
+com\example\carrental\analytics\repository\OccupancyRepository.class
+com\example\carrental\analytics\model\OccupancyRecord.class
+com\example\carrental\analytics\AnalyticsServiceApplication.class
+com\example\carrental\analytics\event\ReservationConfirmedEvent.class
+com\example\carrental\analytics\model\OccupancyRecord$OccupancyRecordBuilder.class
+com\example\carrental\analytics\event\ReservationConfirmedEvent$ReservationConfirmedEventBuilder.class

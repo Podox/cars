@@ -1,0 +1,22 @@
+<div class="container mx-auto px-4 py-8">
+    <div class="rounded-lg bg-white p-8 shadow-md">
+        <h2 class="mb-6 text-2xl font-bold text-gray-800">User Profile</h2>
+        <div *ngIf="user" class="mb-8">
+            <p class="text-lg"><strong>Username:</strong> {{ user.username }}</p>
+            <p class="text-lg"><strong>Email:</strong> {{ user.email }}</p>
+            <p class="text-lg"><strong>Role:</strong> {{ user.role }}</p>
+        </div>
+
+        <h3 class="mb-4 text-xl font-bold text-gray-800">My Rentals</h3>
+        <div *ngIf="rentals.length === 0" class="text-gray-600">No rentals found.</div>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div *ngFor="let rental of rentals" class="rounded-lg border p-4 shadow-sm">
+                <p><strong>Rental ID:</strong> {{ rental.id }}</p>
+                <p><strong>Car ID:</strong> {{ rental.carId }}</p>
+                <p><strong>Start Date:</strong> {{ rental.startDate }}</p>
+                <p><strong>End Date:</strong> {{ rental.endDate }}</p>
+                <p><strong>Status:</strong> <span class="font-bold text-green-600">{{ rental.status }}</span></p>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,5 @@
+CREATE DATABASE car_db;
+CREATE DATABASE payment_db;
+CREATE DATABASE rental_db;
+CREATE DATABASE analytics_db;
+CREATE DATABASE user_db;

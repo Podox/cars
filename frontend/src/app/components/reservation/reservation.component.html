@@ -1,0 +1,26 @@
+<div class="flex min-h-screen items-center justify-center bg-gray-100">
+    <div class="w-full max-w-md rounded-lg bg-white p-8 shadow-md">
+        <h2 class="mb-6 text-center text-2xl font-bold text-gray-800">Make a Reservation</h2>
+        <div *ngIf="car" class="mb-6 rounded bg-blue-50 p-4">
+            <h3 class="font-bold text-blue-800">{{ car.make }} {{ car.model }}</h3>
+            <p class="text-blue-600">Daily Rate: \${{ car.dailyRate }}</p>
+        </div>
+        <form (ngSubmit)="onSubmit()">
+            <div class="mb-4">
+                <label class="mb-2 block text-sm font-bold text-gray-700" for="startDate">Start Date</label>
+                <input [(ngModel)]="startDate" name="startDate"
+                    class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    type="date" id="startDate" required>
+            </div>
+            <div class="mb-6">
+                <label class="mb-2 block text-sm font-bold text-gray-700" for="endDate">End Date</label>
+                <input [(ngModel)]="endDate" name="endDate"
+                    class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    type="date" id="endDate" required>
+            </div>
+            <button
+                class="w-full rounded-md bg-blue-600 px-4 py-2 text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                type="submit">Confirm Reservation</button>
+        </form>
+    </div>
+</div>

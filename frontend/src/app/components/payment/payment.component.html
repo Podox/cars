@@ -1,0 +1,30 @@
+<div class="flex min-h-screen items-center justify-center bg-gray-100">
+    <div class="w-full max-w-md rounded-lg bg-white p-8 shadow-md">
+        <h2 class="mb-6 text-center text-2xl font-bold text-gray-800">Payment</h2>
+        <p class="mb-6 text-center text-gray-600">Enter your payment details (Mock)</p>
+        <form (ngSubmit)="onSubmit()">
+            <div class="mb-4">
+                <label class="mb-2 block text-sm font-bold text-gray-700" for="cardNumber">Card Number</label>
+                <input class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    type="text" id="cardNumber" placeholder="0000 0000 0000 0000">
+            </div>
+            <div class="mb-4 flex gap-4">
+                <div class="w-1/2">
+                    <label class="mb-2 block text-sm font-bold text-gray-700" for="expiry">Expiry</label>
+                    <input
+                        class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        type="text" id="expiry" placeholder="MM/YY">
+                </div>
+                <div class="w-1/2">
+                    <label class="mb-2 block text-sm font-bold text-gray-700" for="cvv">CVV</label>
+                    <input
+                        class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        type="text" id="cvv" placeholder="123">
+                </div>
+            </div>
+            <button
+                class="w-full rounded-md bg-green-600 px-4 py-2 text-white hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-500"
+                type="submit">Pay Now</button>
+        </form>
+    </div>
+</div>

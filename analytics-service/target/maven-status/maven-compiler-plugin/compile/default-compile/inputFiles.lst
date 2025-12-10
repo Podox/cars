@@ -1,0 +1,5 @@
+S:\cars\analytics-service\src\main\java\com\example\carrental\analytics\consumer\AnalyticsConsumer.java
+S:\cars\analytics-service\src\main\java\com\example\carrental\analytics\AnalyticsServiceApplication.java
+S:\cars\analytics-service\src\main\java\com\example\carrental\analytics\model\OccupancyRecord.java
+S:\cars\analytics-service\src\main\java\com\example\carrental\analytics\event\ReservationConfirmedEvent.java
+S:\cars\analytics-service\src\main\java\com\example\carrental\analytics\repository\OccupancyRepository.java
